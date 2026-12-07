@@ -76,11 +76,28 @@ To check the download is intact, compare the result of this command with the
 > tracker sits on this table. Until both sensors are calibrated, the needle and probe
 > positions are wrong. Calibrate again whenever the Patriot transmitter or the pad is moved.
 
-Calibration lives in the app's settings screen, **Calibration & System Check**:
+Calibration happens in the front end, on the app's settings screen
+**Calibration & System Check**. There are two ways to reach it on a new install. Both
+end on the same screen.
+
+**A. The app sends you there (the first time you sign in after installing).**
+Every time Sophia opens, right after sign-in, the dashboard shows a **sensor check**:
+
+- *"Set the ultrasound probe flat on the centre of the skin pad"*, then **Done, it's on the centre**.
+- *"Touch the needle tip to the centre of the skin pad"*, then **Done, it's on the centre**.
+
+On a freshly installed rig this check **fails**, because nothing has been calibrated
+yet. Click **Recalibrate (staff)**. That opens Calibration & System Check. Continue at
+step 3 below.
+
+**B. Go there directly, before anyone signs in (recommended for the install day).**
 
 1. Start **Sophia System** from the Start menu or the desktop.
 2. On the sign-in page, click **Technician: Calibration & System Check** at the bottom.
    If you are already signed in, use the **Calibration & System Check** button on the dashboard.
+
+**Then, on the Calibration & System Check screen:**
+
 3. Sign in with an **administrator** Medulate account.
 4. Under **Patriot Calibration**, click **Start calibration** and confirm. The wizard
    walks you through it on screen:
@@ -94,6 +111,10 @@ Calibration lives in the app's settings screen, **Calibration & System Check**:
    them straight away. "Last calibrated" shows the new date and time.
 6. Still on that screen, run the **Go / No-Go System Test** and check that every
    item passes.
+7. Click **Exit**, sign in, and do the **sensor check** (probe on the pad centre, then
+   needle tip on the pad centre). It must now say **"All set. The sensors look good."**
+   If it still fails, calibrate again. If it keeps failing, see *When you have to
+   rebuild* below.
 
 Calibration is kept through restarts and through updates. You do not have to
 reinstall anything after a normal calibration.
@@ -151,9 +172,9 @@ To test it without running a case, use Start menu → **Sophia Camera Order Chec
 ## Step 5: Ready to train
 
 Start **Sophia System**. Trainees sign in, or self-register with their
-institution's registration code. At each start Sophia checks that the needle and probe
-are where they should be. If a tool is off-centre, it asks staff to recalibrate
-(Step 3).
+institution's registration code. Every time Sophia opens (and again after it has been
+open for a day), the sensor check from Step 3 runs. If a tool reads off-centre, the
+check offers **Recalibrate (staff)**, and staff redo Step 3.
 
 ---
 
