@@ -83,8 +83,8 @@ end on the same screen.
 **A. The app sends you there (the first time you sign in after installing).**
 Every time Sophia opens, right after sign-in, the dashboard shows a **sensor check**:
 
-- *"Set the ultrasound probe flat on the centre of the skin pad"*, then **Done, it's on the centre**.
-- *"Touch the needle tip to the centre of the skin pad"*, then **Done, it's on the centre**.
+- *"Set the ultrasound probe flat on the center of the skin pad"*, then **Done, it's on the center**.
+- *"Touch the needle tip to the center of the skin pad"*, then **Done, it's on the center**.
 
 On a freshly installed rig this check **fails**, because nothing has been calibrated
 yet. Click **Recalibrate (staff)**. That opens Calibration & System Check. Continue at
@@ -111,8 +111,8 @@ step 3 below.
    them straight away. "Last calibrated" shows the new date and time.
 6. Still on that screen, run the **Go / No-Go System Test** and check that every
    item passes.
-7. Click **Exit**, sign in, and do the **sensor check** (probe on the pad centre, then
-   needle tip on the pad centre). It must now say **"All set. The sensors look good."**
+7. Click **Exit**, sign in, and do the **sensor check** (probe on the pad center, then
+   needle tip on the pad center). It must now say **"All set. The sensors look good."**
    If it still fails, calibrate again. If it keeps failing, see *When you have to
    rebuild* below.
 
@@ -173,7 +173,7 @@ To test it without running a case, use Start menu → **Sophia Camera Order Chec
 
 Start **Sophia System**. Trainees sign in, or self-register with their
 institution's registration code. Every time Sophia opens (and again after it has been
-open for a day), the sensor check from Step 3 runs. If a tool reads off-centre, the
+open for a day), the sensor check from Step 3 runs. If a tool reads off-center, the
 check offers **Recalibrate (staff)**, and staff redo Step 3.
 
 ---
