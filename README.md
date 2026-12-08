@@ -18,7 +18,7 @@ contains all of them and installs whatever is missing.
 | Internet | Needed to **sign in** to Sophia and to sync results. The install itself works offline from a USB stick. |
 | Sophia login | An **administrator** Medulate account (institution or platform admin). Calibration only opens for admins. |
 | Hardware | Polhemus Patriot tracker (with the ultrasound probe sensor and the needle sensor), the control box / sensor board, the webcam, and their USB cables |
-| The installer | From [Releases](https://github.com/Near-Shore-Design/sophia-releases/releases/latest). **This repository is private**, so sign in to GitHub with an account that has access first, or bring the installer on a USB stick. |
+| The installer | From [Releases](https://github.com/Near-Shore-Design/sophia-releases/releases/latest), no sign-in needed (or bring it on a USB stick). |
 
 ---
 
@@ -182,8 +182,8 @@ check offers **Recalibrate (staff)**, and staff redo Step 3.
 
 On each start the launcher looks here for a newer release, offers **Install now?**,
 checks the SHA-256, upgrades in place and keeps calibration and settings.
-**While this repository is private, rigs cannot see new releases.** Until it is made
-public, update by running the new installer by hand (Step 1). It upgrades in place.
+No sign-in is needed. Offline rigs can be updated by running the new installer by hand
+(Step 1); it upgrades in place.
 
 ## If something goes wrong
 
